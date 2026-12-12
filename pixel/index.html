@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بيكسل | استوديو إبداعي رقمي</title>
+    <meta
+      name="description"
+      content="بيكسل — استوديو رقمي متخصص في تصميم المواقع والهوية البصرية وتجربة المستخدم."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c3aed'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- الكور الضوئيةorخلفية متحركة -->
+    <div class="bg-orbs" aria-hidden="true">
+      <span class="orb orb-1"></span>
+      <span class="orb orb-2"></span>
+      <span class="orb orb-3"></span>
+    </div>
+
+    <!-- شريط التنقل -->
+    <header class="nav" id="nav">
+      <a class="logo" href="#hero">بيكسل<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#services">خدماتنا</a>
+        <a href="#work">أعمالنا</a>
+        <a href="#stats">أرقامنا</a>
+        <a href="#pricing">الباقات</a>
+        <a href="#about">من نحن</a>
+        <a href="#media">الوسائط</a>
+        <a href="#faq">أسئلة</a>
+      </nav>
+      <a class="btn btn-small" href="#contact">ابدأ مشروعك</a>
+    </header>
+
+    <main>
+      <!-- =====الاساس===== -->
+      <section class="hero" id="hero">
+        <div class="hero-content reveal">
+          <span class="badge">✦ استوديو تصميم وتطوير</span>
+          <h1>
+            نحوّل أفكارك إلى <span class="grad-text">تجارب رقمية</span> لا تُنسى
+          </h1>
+          <p class="lead">
+            مواقع سريعة، هوية بصرية قوية، وتجربة مستخدم تجعل زوارك عملاء دائمين.
+            كل بكسل عندنا ليه معنى.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">شوف شغلنا</a>
+            <a class="btn btn-ghost" href="#services">تعرّف علينا</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>+120</strong><span>مشروع مكتمل</span></div>
+            <div class="sep"></div>
+            <div><strong>98%</strong><span>رضا العملاء</span></div>
+            <div class="sep"></div>
+            <div><strong>24/7</strong><span>دعم مستمر</span></div>
+          </div>
+        </div>
+        <div class="hero-card reveal" aria-hidden="true">
+          <div class="glass-card tilt">
+            <div class="card-dots"><i></i><i></i><i></i></div>
+            <div class="code-line"><b>const</b> idea = <s>"حلم"</s>;</div>
+            <div class="code-line">
+              <b>const</b> result = pixel.<u>build</u>(idea);
+            </div>
+            <div class="code-line glow">// ✔ تم النشر بنجاح</div>
+            <div class="card-bar"><span></span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== الخدمات ====== -->
+      <section class="section" id="services">
+        <div class="section-head reveal">
+          <span class="kicker">خدماتنا</span>
+          <h2>كل اللي مشروعك محتاجه في مكان واحد</h2>
+        </div>
+        <div class="grid services-grid">
+          <article class="service reveal">
+            <div class="icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#7dd3fc"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="8.5" cy="10" r="1.2" fill="#7dd3fc" />
+                <circle cx="12" cy="7.5" r="1.2" fill="#7dd3fc" />
+                <circle cx="15.5" cy="10" r="1.2" fill="#7dd3fc" />
+                <path
+                  d="M12 21c-1.5 0-2-1-1.2-2.2.9-1.3.2-2.8-1.3-2.8H7a5 5 0 0 1 5-9 7 7 0 0 1 0 14z"
+                />
+              </svg>
+            </div>
+            <h3>تصميم واجهات UI/UX</h3>
+            <p>تصاميم عصرية مبنية على سلوك المستخدم، مش مجرد ألوان حلوة.</p>
+          </article>
+          <article class="service reveal">
+            <div class="icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#7dd3fc"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" />
+              </svg>
+            </div>
+            <h3>تطوير مواقع سريعة</h3>
+            <p>كود نظيف وأداء يتخطى 95 في اختبارات السرعة.</p>
+          </article>
+          <article class="service reveal">
+            <div class="icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#7dd3fc"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M12 15c5-3 7-8 7-11-3 0-8 2-11 7-1.5 2.5-1 4-1 4s1.5.5 4-1z"
+                />
+                <path d="M9 15l-3 1 1-3M7 19c-1 1-3 2-3 2s1-2 2-3" />
+                <circle cx="14" cy="10" r="1.6" />
+              </svg>
+            </div>
+            <h3>هوية بصرية</h3>
+            <p>شعار وألوان وخطوط تخلي برندك متعرف عليه من أول نظرة.</p>
+          </article>
+          <article class="service reveal">
+            <div class="icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#7dd3fc"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 17l5-6 4 3 6-8 3 3" />
+                <path d="M3 21h18" />
+              </svg>
+            </div>
+            <h3>تحسين محركات البحث</h3>
+            <p>ظهور أعلى في جوجل بمحتوى وبنية تقنية مدروسة.</p>
+          </article>
+          <article class="service reveal">
+            <div class="icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#7dd3fc"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="9" cy="20" r="1.6" />
+                <circle cx="17" cy="20" r="1.6" />
+                <path d="M3 4h2l2.4 11h10.4l2-8H7" />
+              </svg>
+            </div>
+            <h3>متاجر إلكترونية</h3>
+            <p>متجر متكامل بسلة ودفع آمن ولوحة تحكم سهلة.</p>
+          </article>
+          <article class="service reveal">
+            <div class="icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#7dd3fc"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M12 21s-7-4.6-9-9c-1.4-3 .5-6 3.5-6 2 0 3.5 1.2 5.5 3.5C14 7.2 15.5 6 17.5 6c3 0 4.9 3 3.5 6-2 4.4-9 9-9 9z"
+                />
+              </svg>
+            </div>
+            <h3>دعم مستمر</h3>
+            <p>مش بنسلم ونمشي — متابعة وتحديثات دورية بعد التسليم.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====== الأعمال ====== -->
+      <section class="section" id="work">
+        <div class="section-head reveal">
+          <span class="kicker">أعمالنا</span>
+          <h2>مشاريع نفخر بيها</h2>
+        </div>
+        <!-- صور المشاريع: الملفات work-*.png لازم تبقى جنب index.html -->
+        <div class="grid work-grid">
+          <a class="work reveal" href="#"
+            ><div class="thumb t1">
+              <img
+                src="work-noor-academy.png"
+                alt="أكاديمية نور — منصة كورسات"
+                width="840"
+                height="510"
+                loading="lazy"
+              /><span>منصة تعليمية</span>
+            </div>
+            <h3>أكاديمية نور</h3>
+            <p>منصة كورسات بـ 40 ألف طالب</p></a
+          >
+          <a class="work reveal" href="#"
+            ><div class="thumb t2">
+              <img
+                src="work-style-store.png"
+                alt="ستايل ستور — متجر أزياء"
+                width="840"
+                height="510"
+                loading="lazy"
+              /><span>متجر إلكتروني</span>
+            </div>
+            <h3>ستايل ستور</h3>
+            <p>متجر أزياء بنمو مبيعات 3x</p></a
+          >
+          <a class="work reveal" href="#"
+            ><div class="thumb t3">
+              <img
+                src="work-aqar-pro.png"
+                alt="عقاري برو — لوحة إدارة عقارات"
+                width="840"
+                height="510"
+                loading="lazy"
+              /><span>تطبيق ويب</span>
+            </div>
+            <h3>عقاري برو</h3>
+            <p>لوحة إدارة عقارات ذكية</p></a
+          >
+          <a class="work reveal" href="#"
+            ><div class="thumb t4">
+              <img
+                src="work-qahwa-dokkan.png"
+                alt="قهوة دكان — هوية بصرية"
+                width="840"
+                height="510"
+                loading="lazy"
+              /><span>هوية بصرية</span>
+            </div>
+            <h3>قهوة دكان</h3>
+            <p>براند كامل لسلسلة كافيهات</p></a
+          >
+        </div>
+      </section>
+
+      <!-- ====== الأرقام ====== -->
+      <section class="stats" id="stats">
+        <div class="stat reveal">
+          <strong data-count="120">0</strong><span>مشروع مكتمل</span>
+        </div>
+        <div class="stat reveal">
+          <strong data-count="87">0</strong><span>عميل سعيد</span>
+        </div>
+        <div class="stat reveal">
+          <strong data-count="14">0</strong><span>جائزة تصميم</span>
+        </div>
+        <div class="stat reveal">
+          <strong data-count="6">0</strong><span>سنوات خبرة</span>
+        </div>
+      </section>
+
+      <!-- ====== الباقات ====== -->
+      <section class="section" id="pricing">
+        <div class="section-head reveal">
+          <span class="kicker">الباقات</span>
+          <h2>أسعار واضحة من غير مفاجآت</h2>
+        </div>
+        <div class="grid pricing-grid">
+          <article class="plan reveal">
+            <h3>انطلاقة</h3>
+            <div class="price">4,900 <small>ج.م</small></div>
+            <ul>
+              <li>موقع من صفحة واحدة</li>
+              <li>تصميم متجاوب</li>
+              <li>تسليم خلال أسبوع</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">اطلبها</a>
+          </article>
+          <article class="plan featured reveal">
+            <span class="tag">الأكثر طلبًا</span>
+            <h3>احترافية</h3>
+            <div class="price">12,500 <small>ج.م</small></div>
+            <ul>
+              <li>موقع كامل حتى 6 صفحات</li>
+              <li>لوحة تحكم</li>
+              <li>تهيئة SEO أساسية</li>
+              <li>دعم 3 شهور</li>
+            </ul>
+            <a class="btn btn-primary" href="#contact">اطلبها</a>
+          </article>
+          <article class="plan reveal">
+            <h3>مؤسسات</h3>
+            <div class="price">حسب <small>المشروع</small></div>
+            <ul>
+              <li>حلول مخصصة بالكامل</li>
+              <li>فريق مخصص</li>
+              <li>عقد صيانة سنوي</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">كلّمنا</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====== من نحن: عناصر النصوص (المحاضرة 2) ====== -->
+      <section class="section" id="about">
+        <div class="section-head reveal">
+          <span class="kicker">من نحن</span>
+          <h2>قصة بيكسل</h2>
+        </div>
+        <article class="about-box">
+          <h3>بدأنا ازاي؟</h3>
+          <p>
+            بدأ <strong>بيكسل</strong> كفكرة بسيطة، و<em>كل بكسل</em> فيه ليه
+            قصة. الاسم جاي من <abbr title="Picture Element">Pixel</abbr> يعني
+            أصغر وحدة في الصورة.
+          </p>
+          <p>
+            المعادلة: H<sub>2</sub>O و x<sup>2</sup> بس في الويب بنكتب
+            <code>&lt;p&gt;</code> و <kbd>Ctrl</kbd> + <kbd>S</kbd>. السعر
+            القديم <del>6,000</del> <ins>4,900</ins> ج.م، وده
+            <mark>عرض محدود</mark>. <small>الأسعار تقريبية.</small>
+          </p>
+          <blockquote cite="https://example.com">
+            الجودة مش مصادفة، دي نتيجة مجهود ذكي.
+            <footer>— <cite>فريق بيكسل</cite></footer>
+          </blockquote>
+          <p>
+            آخر تحديث: <time datetime="2026-12-03">3 ديسمبر 2026</time> &copy;
+            بيكسل &nbsp;|&nbsp; A &amp; B &lt; C &gt; D
+          </p>
+          <address>
+            العنوان: الإسماعيلية، مصر —
+            <a href="mailto:hello@pixelstudio.example">wajihnaem@gmail.com</a>
+          </address>
+          <pre>
+function build(idea) {
+    return "pixel";
+}</pre
+          >
+          <hr />
+          <h4>خطوات العمل (قائمة مرتبة)</h4>
+          <ol>
+            <li>نسمع فكرتك</li>
+            <li>نرسم التصميم</li>
+            <li>نبرمج الموقع</li>
+            <li>نسلّم ونتابع</li>
+          </ol>
+          <h4>فريقنا (قائمة غير مرتبة متداخلة)</h4>
+          <ul class="plain-list">
+            <li>
+              التصميم
+              <ul>
+                <li>UI</li>
+                <li>UX</li>
+              </ul>
+            </li>
+            <li>
+              البرمجة
+              <ul>
+                <li>Front-end</li>
+                <li>Back-end</li>
+              </ul>
+            </li>
+          </ul>
+          <h4>مصطلحات (قائمة وصفية)</h4>
+          <dl>
+            <dt>HTML</dt>
+            <dd>لغة بناء هيكل الصفحة.</dd>
+            <dt>CSS</dt>
+            <dd>لغة تنسيق الشكل.</dd>
+          </dl>
+          <p>
+            روابط: <a href="#hero">للأعلى</a> ·
+            <a href="https://example.com" target="_blank" rel="noopener"
+              >رابط خارجي (تبويب جديد)</a
+            >
+            · <a href="mailto:hello@pixelstudio.example">إيميل</a> ·
+            <a href="tel:+201000000000">اتصل</a>
+          </p>
+        </article>
+        <aside class="note">
+          💡 معلومة جانبية (aside): بنرد على كل الرسائل خلال 24 ساعة.
+        </aside>
+
+        <!-- ====== فيديو الحكاية (الأنيميشن) ====== -->
+        <!-- عشان تضيف الفيديو: حط الملف باسم story.mp4 جنب index.html، وهيشتغل هنا لوحده. -->
+        <figure class="story-video">
+          <video controls preload="none" playsinline poster="video-poster.svg">
+            <source src="story.mp4" type="video/mp4" />
+            متصفحك مش بيدعم تشغيل الفيديو.
+          </video>
+          <figcaption class="video-caption">
+            فيديو قصير بيحكي حكاية بيكسل من أول فكرة لحد التسليم.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- ====== جدول الباقات (المحاضرة 3) ====== -->
+      <section class="section" id="compare">
+        <div class="section-head reveal">
+          <span class="kicker">مقارنة</span>
+          <h2>جدول مقارنة الباقات</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="compare">
+            <caption>
+              مقارنة بين الباقات الثلاث
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" rowspan="2">الميزة</th>
+                <th scope="colgroup" colspan="3">الباقة</th>
+              </tr>
+              <tr>
+                <th scope="col">انطلاقة</th>
+                <th scope="col">احترافية</th>
+                <th scope="col">مؤسسات</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">عدد الصفحات</th>
+                <td>1</td>
+                <td>6</td>
+                <td>مفتوح</td>
+              </tr>
+              <tr>
+                <th scope="row">لوحة تحكم</th>
+                <td>✘</td>
+                <td>✔</td>
+                <td>✔</td>
+              </tr>
+              <tr>
+                <th scope="row">الدعم</th>
+                <td>—</td>
+                <td colspan="2">3 شهور أو أكتر</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <th scope="row">السعر (ج.م)</th>
+                <td>4,900</td>
+                <td>12,500</td>
+                <td>حسب المشروع</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- ====== الوسائط (المحاضرة 3) ====== -->
+      <section class="section" id="media">
+        <div class="section-head reveal">
+          <span class="kicker">الوسائط</span>
+          <h2>صور وصوت وفيديو</h2>
+        </div>
+        <div class="grid media-grid">
+          <figure>
+            <img
+              src="project-01.png"
+              alt="واجهة منصة الكورسات: مشغّل الدروس وقائمة محتوى الكورس"
+              width="1200"
+              height="660"
+              loading="lazy"
+            />
+            <figcaption>الشكل 1: مشروع المنصة التعليمية</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="project-02.png"
+              alt="صفحة منتج في المتجر الإلكتروني"
+              width="1200"
+              height="660"
+              loading="lazy"
+            />
+            <figcaption>الشكل 2: المتجر الإلكتروني</figcaption>
+          </figure>
+        </div>
+        <div class="grid media-grid">
+          <!-- التعليق الصوتي: حط الملف باسم intro.mp3 جنب index.html -->
+          <figure>
+            <audio controls>
+              <source src="intro.mp3" type="audio/mpeg" />
+              متصفحك لا يدعم الصوت.
+            </audio>
+            <figcaption>التعليق الصوتي</figcaption>
+          </figure>
+        </div>
+        <iframe
+          title="خريطة الإسماعيلية"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=32.2%2C30.55%2C32.3%2C30.62"
+          width="100%"
+          height="280"
+          loading="lazy"
+        ></iframe>
+        <details>
+          <summary>إيه اللي بيحصل بعد الطلب؟ (details / summary)</summary>
+          <p>بنتواصل معاك ونبدأ التخطيط خلال 24 ساعة.</p>
+        </details>
+        <p>
+          تقدم المشروع: <progress value="70" max="100">70%</progress> &nbsp; رضا
+          العملاء:
+          <meter value="0.98" min="0" max="1" low="0.4" high="0.8" optimum="1">
+            98%
+          </meter>
+        </p>
+      </section>
+
+      <!-- ====== أسئلة ====== -->
+      <section class="section" id="faq">
+        <div class="section-head reveal">
+          <span class="kicker">أسئلة</span>
+          <h2>أسئلة شائعة</h2>
+        </div>
+        <details>
+          <summary>بتشتغلوا مع مين؟</summary>
+          <p>أي حد محتاج موقع أو هوية.</p>
+        </details>
+        <details>
+          <summary>بياخد وقت قد إيه؟</summary>
+          <p>من أسبوع لـ 6 أسابيع حسب المشروع.</p>
+        </details>
+      </section>
+
+      <!-- ====== تواصل ====== -->
+      <section class="cta reveal" id="contact">
+        <h2>جاهز تبدأ؟</h2>
+        <p>احكِ لنا عن فكرتك وهنرجع لك بخطة واضحة خلال 24 ساعة.</p>
+        <a
+          class="btn btn-primary btn-big"
+          href="mailto:hello@pixelstudio.example"
+          >تواصل معنا</a
+        >
+      </section>
+
+      <!-- ====== الفورم (المحاضرة 4) ====== -->
+      <section class="section" id="form">
+        <div class="section-head reveal">
+          <span class="kicker">اطلب مشروعك</span>
+          <h2>فورم التواصل</h2>
+        </div>
+        <form 
+          class="contact-form"
+          action="https://example.com/submit"
+          method="post"
+          autocomplete="on"
+        >
+          <fieldset>
+            <legend>بياناتك</legend>
+            <p>
+              <label for="fname">الاسم الكامل</label>
+              <input
+                type="text"
+                id="fname"
+                name="fname"
+                placeholder="اكتب اسمك"
+                required
+                maxlength="50"
+                outofocus
+              />
+            </p>
+            <p>
+              <label for="email">الإيميل</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@mail.com"
+                required
+              />
+            </p>
+            <p>
+              <label for="pass">كلمة المرور</label>
+              <input
+                type="password"
+                id="pass"
+                name="pass"
+                minlength="8"
+                required
+              />
+            </p>
+            <p>
+              <label for="phone">الموبايل</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                pattern="01[0-9]{9}"
+                placeholder="01XXXXXXXXX"
+                title="11 رقم يبدأ بـ 01"
+              />
+            </p>
+            <p>
+              <label for="site">موقعك الحالي</label>
+              <input type="url" id="site" name="site" placeholder="https://" />
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>تفاصيل المشروع</legend>
+            <p>
+              <label for="type">نوع المشروع</label>
+              <select id="type" name="type">
+                <optgroup label="مواقع">
+                  <option value="web">موقع تعريفي</option>
+                  <option value="shop" selected>متجر إلكتروني</option>
+                </optgroup>
+                <optgroup label="أخرى">
+                  <option value="brand">هوية بصرية</option>
+                </optgroup>
+              </select>
+            </p>
+            <p>
+              الباقة: <input type="radio" id="p1" name="plan" value="1" /><label
+                for="p1"
+                >انطلاقة</label
+              >
+              <input type="radio" id="p2" name="plan" value="2" checked /><label
+                for="p2"
+                >احترافية</label
+              >
+              <input type="radio" id="p3" name="plan" value="3" /><label
+                for="p3"
+                >مؤسسات</label
+              >
+            </p>
+            <p>
+              خدمات إضافية:
+              <input type="checkbox" id="s1" name="extra" value="seo" /><label
+                for="s1"
+                >SEO</label
+              >
+              <input type="checkbox" id="s2" name="extra" value="logo" /><label
+                for="s2"
+                >شعار</label
+              >
+            </p>
+            <p>
+              <label for="budget"
+                >الميزانية: <output id="out">10000</output></label
+              >
+              <input
+                type="range"
+                id="budget"
+                name="budget"
+                min="1000"
+                max="50000"
+                step="1000"
+                value="10000"
+              />
+            </p>
+            <p>
+              <label for="num">عدد الصفحات</label>
+              <input
+                type="number"
+                id="num"
+                name="pages"
+                min="1"
+                max="20"
+                value="5"
+              />
+            </p>
+            <p>
+              <label for="date">موعد التسليم</label>
+              <input type="date" id="date" name="date" />
+            </p>
+            <p>
+              <label for="color">لون مفضل</lsabel>
+              <input type="color" id="color" name="color" value="#7c3aed" />
+            </p>
+            <p>
+              <label for="file">ملف مرفق</label>
+              <input type="file" id="file" name="file" />
+            </p>
+            <p>
+              <label for="city">المدينة</label>
+              <input list="cities" id="city" name="city" />
+              <datalist id="cities">
+                <option value="الإسماعيلية"></option>
+                <option value="القاهرة"></option>
+                <option value="بورسعيد"></option>
+              </datalist>
+            </p>
+            <p>
+              <label for="msg">رسالتك</label>
+              <textarea
+                id="msg"
+                name="msg"
+                rows="4"
+                cols="40"
+                placeholder="احكِ لنا عن فكرتك"
+              ></textarea>
+            </p>
+            <input type="hidden" name="source" value="pixel-site" />
+            <p>
+              <label for="ro">حقل للقراءة فقط</label>
+              <input type="text" id="ro" value="بيكسل" readonly />
+              <input type="text" value="معطّل" disabled />
+            </p>
+          </fieldset>
+          <p>
+            <button type="submit">إرسال</button>
+            <button type="reset">مسح</button>
+          
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <a class="logo" href="#hero">بيكسل<span>.</span></a>
+      <p>© 2026 استوديو بيكسل — صُنع بحب في مصر</p>
+    </footer>
+
+    <script>
+      // ظهور العناصر عند التمرير
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("show");
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.15 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // عدّاد الأرقام
+      const counterIO = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (!e.isIntersecting) return;
+            const el = e.target,
+              target = +el.dataset.count;
+            let cur = 0;
+            const step = Math.max(1, Math.round(target / 60));
+            const tick = () => {
+              cur = Math.min(target, cur + step);
+              el.textContent = "+" + cur;
+              if (cur < target) requestAnimationFrame(tick);
+            };
+            tick();
+            counterIO.unobserve(el);
+          });
+        },
+        { threshold: 0.6 },
+      );
+      document
+        .querySelectorAll("[data-count]")
+        .forEach((el) => counterIO.observe(el));
+
+      // ظل الشريط عند التمرير
+      addEventListener("scroll", () => {
+        document
+          .getElementById("nav")
+          .classList.toggle("scrolled", scrollY > 40);
+      });
+    </script>
+  </body>
+</html>
